@@ -343,7 +343,9 @@ const vinterobservatorietIds = [278, 279, 280];
 const preEnzymjaktenData = {
   ...currentData,
   bokmarken: currentData.bokmarken
-    .filter(bm => ![...vinterobservatorietIds, nodeNetworkId, flocklabId, malmopanelId, 274, 273, 272, 271, 270, 269, 268, 267, 266, 265, 264, 263, 262, 261, 260, 259, 258, 257, 256, 255, 254, 253, 252, 251, 250, 249, 248, fargateljenId, enzymjaktenId].includes(bm.id))
+    // Enzymjakten fick det första id:t efter den historiska basen. En övre
+    // id-gräns håller därför corpuset låst även när nya poster tillkommer.
+    .filter(bm => bm.id < enzymjaktenId)
     // Explorations fick ny titel och beskrivning efter de låsta historiska corpusen.
     .map(bm => bm.id === 67 && bm.url === 'https://hktcr.github.io/explorations/'
       ? { ...bm, titel: 'Exploration', beskrivning: '' } : bm)

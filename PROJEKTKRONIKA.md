@@ -619,3 +619,28 @@ Drive-återläsning och reproducerbar testkörning. Signatur: gAIa.
 ## 2026-11-26 | Två övningskryss i ellära och magnetism
 
 På uttrycklig beställning lades två offentliga, fristående NO-webbappar till i Skola och undervisning: Gnistkrysset (281, 38 ord) och El- och magnetismkrysset (282, 49 ord). Båda har direktlänk, egen beskrivning, ämnesfacetter och kort i siteregistret. Inga tidigare bokmärken ändrades. [Versionsbundet bygge och testrecept för båda kryssen](https://github.com/hktcr/gaia-play/tree/2764408dab25347fb8e5da715f24b443a7685eb5/gnistkrysset).
+
+
+## 2026-11-30 | Veckounderhåll och tre inventeringsbilder
+
+Sedan föregående veckokvitto har MärkR fått Spark Crossword (283) samt tre
+offentliga inventeringsbilder: råkbon i Åstorp 2026 (284), kornsparv i Skåne
+(285) och backsvala i Skåne (286). Inventeringsposterna är aktiva webbappar i
+Natur och fältarbete med källgrundade beskrivningar och separata ämnesfacetter.
+Deras publika GitHub Pages-adresser öppnades vid veckokontrollen.
+
+Kontrollen fann ingen avvikelse i `bokmarken.json`, men den reproducerbara
+testsvitens historiska FotoR- och Drive-corpus räknade felaktigt in de sex
+senare posterna 281–286. Rekonstruktionen av corpuset före Enzymjakten
+avgränsas nu med den stabila id-gränsen före post 246 i stället för en lista
+som behövde utökas för varje ny post. De versionslåsta hashvärdena och
+sökutfallen ändras inte.
+
+FotoR-kedjan 235 → 236 → 234 återlästes i Drive. Analysinkorgen var tom, så
+ingen bildid eller originalpekare behövde följas. Samtliga åtta aktiva
+mappgenvägar öppnades skrivskyddat. JSON, JavaScript och hela testsviten
+verifierades efter rättelsen.
+
+workstream_id: WS-c8d6982e-3021-5dc9-a78c-0c113f338e8a;
+event_id: EVT-markr-veckounderhall-20261130. Evidens: färsk `main`,
+Drive-återläsning och reproducerbar testkörning. Signatur: gAIa.
