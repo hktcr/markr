@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-11-28",
+  "uppdaterad": "2026-11-30",
   "taxonomiVersion": 2,
   "omraden": [
     "Skola och undervisning",
@@ -12,6 +12,29 @@
     "Allmän kunskap och referens"
   ],
   "bokmarken": [
+    {
+      "id": 287,
+      "url": "https://hktcr.github.io/gaia-tools/utskriftsmallar/",
+      "titel": "Utskriftsmallar · kalenderinlägg för Moleskine Large",
+      "beskrivning": "Linjerad, prickad (dotted) och blank PDF för anteckningar i kalendern. Skriv ut dubbelsidigt på liggande A4 i faktisk storlek, klipp och vik. Färdigbladen är 122 × 198 mm och passar Moleskine Large (130 × 210 mm).",
+      "omrade": "Privat och resor",
+      "typ": "Dokument",
+      "kontexter": [],
+      "projekt": [],
+      "period": "2026",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-11-30",
+      "amnen": [
+        "Utskriftsmallar",
+        "Kalender",
+        "Moleskine",
+        "Anteckningar",
+        "A4"
+      ]
+    },
     {
       "id": 286,
       "url": "https://hktcr.github.io/gaia-tools/backsvala/hoor-2026/",
