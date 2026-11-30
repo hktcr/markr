@@ -13,6 +13,32 @@
   ],
   "bokmarken": [
     {
+      "id": 288,
+      "url": "https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/regeringsrapporter/redovisning-av-regeringsuppdrag/2026/vetenskaplig-grund/att-sakerstalla-vetenskaplig-grund-och-beprovad-erfarenhet-i-utbildningen.pdf",
+      "titel": "Skolinspektionen · Vetenskaplig grund och beprövad erfarenhet i utbildningen (2026:082)",
+      "beskrivning": "Offentlig originalrapport från Skolinspektionen, publicerad 15 juni 2026. Tematisk granskning av 30 huvudmäns arbete med vetenskaplig grund, beprövad erfarenhet och stöd till skolorna.",
+      "omrade": "Skola och undervisning",
+      "typ": "Dokument",
+      "kontexter": [],
+      "projekt": [],
+      "amnen": [
+        "Vetenskaplig grund",
+        "Skolutveckling",
+        "Forskning"
+      ],
+      "period": "2026",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [
+        "Skola",
+        "Vetenskaplig grund",
+        "Beprövad erfarenhet",
+        "Skolinspektionen"
+      ],
+      "mappForalderId": null,
+      "tillagd": "2026-11-30"
+    },
+    {
       "id": 287,
       "url": "https://hktcr.github.io/gaia-tools/utskriftsmallar/",
       "titel": "Utskriftsmallar · kalenderinlägg för Moleskine Large",
