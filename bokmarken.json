@@ -13,6 +13,72 @@
   ],
   "bokmarken": [
     {
+      "id": 289,
+      "url": "https://vinterobservatoriet-lararprov.hlgk.chatgpt.site/?klass=a1",
+      "titel": "Vinterobservatoriet · Lärarkopia A1",
+      "beskrivning": "Interaktiv förhandsvisning av klassens julkalender, med luckanimationer och uppgifter. Använd den fullständiga lärarlänk du fått för att öppna alla luckor. Detta är inte elevkalendern.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Naturvetenskap",
+        "Julkalender"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-11-30"
+    },
+    {
+      "id": 290,
+      "url": "https://vinterobservatoriet-lararprov.hlgk.chatgpt.site/?klass=d1",
+      "titel": "Vinterobservatoriet · Lärarkopia D1",
+      "beskrivning": "Interaktiv förhandsvisning av klassens julkalender, med luckanimationer och uppgifter. Använd den fullständiga lärarlänk du fått för att öppna alla luckor. Detta är inte elevkalendern.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Naturvetenskap",
+        "Julkalender"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-11-30"
+    },
+    {
+      "id": 291,
+      "url": "https://vinterobservatoriet-lararprov.hlgk.chatgpt.site/?klass=e1",
+      "titel": "Vinterobservatoriet · Lärarkopia E1",
+      "beskrivning": "Interaktiv förhandsvisning av klassens julkalender, med luckanimationer och uppgifter. Använd den fullständiga lärarlänk du fått för att öppna alla luckor. Detta är inte elevkalendern.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Naturvetenskap",
+        "Julkalender"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-11-30"
+    },
+    {
       "id": 288,
       "url": "https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/regeringsrapporter/redovisning-av-regeringsuppdrag/2026/vetenskaplig-grund/att-sakerstalla-vetenskaplig-grund-och-beprovad-erfarenhet-i-utbildningen.pdf",
       "titel": "Skolinspektionen · Vetenskaplig grund och beprövad erfarenhet i utbildningen (2026:082)",
