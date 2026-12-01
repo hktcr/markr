@@ -13,10 +13,40 @@
   ],
   "bokmarken": [
     {
+      "id": 301,
+      "url": "https://hktcr.github.io/gaia-tools/vattenanalogin/",
+      "titel": "Vattenanalogin · två slangar, samma nivåskillnad",
+      "beskrivning": "Interaktiv demonstration för NO och projektor: starta och stoppa pumpen, öppna och stäng enskilda kranar, jämför flödet i varje slang med totalflödet. Analogin visar varför spänningen över parallella grenar är densamma och varför strömmen i den andra grenen kan vara oförändrad.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Ellära",
+        "Vattenanalogi",
+        "Interaktiv demonstration",
+        "Serie- och parallellkoppling",
+        "Resistans",
+        "Ström",
+        "Spänning",
+        "Simulering"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
       "id": 292,
       "url": "https://hktcr.github.io/gaia-tools/kretsprojektor/",
       "titel": "Kretsprojektorn · ellära",
-      "beskrivning": "Stort klickbart kopplingsschema för NO, projektor och helskärm. Växla mellan enkel och stor krets, serie, parallell och blandad. Visa ström i A, spänning i V eller lampornas effekt i W var för sig.",
+      "beskrivning": "Stort klickbart kopplingsschema för NO, projektor och helskärm. Växla mellan flera kretsstorlekar samt serie-, parallell- och blandad koppling. Visa ström i A, spänning i V eller lampornas effekt i W var för sig.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],

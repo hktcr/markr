@@ -648,3 +648,8 @@ Drive-återläsning och reproducerbar testkörning. Signatur: gAIa.
 ## 2026-12-01 | Kretsprojektorn och frisläppta NP-kort
 
 Tillagda under Skola och undervisning: [Kretsprojektorn](https://hktcr.github.io/gaia-tools/kretsprojektor/) samt [NP-kort för ellära och magnetism](https://hktcr.github.io/gaia-tools/np-ellara/) med sju sökbara djuplänkar. Två källänkar per kort, direkt till rätt sida i prov och bedömningsanvisning. Tidigare bokmärken bevarades.
+
+### 2026-12-01 · Vattenanalogin i NO
+
+- Vattenanalogin har en separat sökpost och en sajtöversiktslänk. Sökord: vattenanalogi, interaktiv demonstration, parallellkoppling, ström, spänning och resistans.
+- Kretsprojektorns registrerade beskrivning anger nu flera kretsstorlekar.
