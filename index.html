@@ -10,6 +10,24 @@
 <link rel="stylesheet" href="style.css?v=20261125-sokgenvagar">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="ikon-192.png">
+<style>
+.lektionskort:not([hidden]){margin:0 0 1rem;padding:.75rem 1rem;border:1px solid #7f8da6;border-radius:.6rem}
+.lektionskort h2{font:inherit;font-weight:600;margin:0 0 .35rem;color:#bfcee9}
+.lektionskort p{margin:.25rem 0}
+.lektionskort details{border-top:1px solid #485267;padding:.25rem 0}
+.lektionskort summary{min-height:44px;align-content:center;cursor:pointer}
+.lektionskort ul{padding-left:0;list-style:none;margin:0}
+.lektionskort li{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;border-top:1px solid #3f4651;padding:.2rem 0}
+.lektionskort li a{min-height:44px;align-content:center;color:inherit}
+.lektionskort li small{opacity:.9}
+.lektionskort .lektion-intern-rad{color:#bfd5fb;border-left:3px solid #7c9ccc;padding-left:.5rem}
+.lektionskort button,.lektion-import button{cursor:pointer;min-height:44px;padding:.35rem .6rem;border:1px solid currentColor;border-radius:.4rem;background:transparent;color:inherit}
+.lektionskort-traff>[id$="traffar"] .tomt{display:none}
+.lektion-import{display:inline-block;text-align:left}
+.lektion-import summary{cursor:pointer}
+.lektion-import label,.lektion-import input{display:block;max-width:100%}
+.lektion-import p{max-width:32rem}
+</style>
 </head>
 <body>
 
@@ -77,6 +95,7 @@
         </div>
       </aside>
       <div class="soklista">
+        <section class="lektionskort" id="lektionskort-resultat" aria-label="Lektionskort" hidden></section>
         <ul class="traffar" id="traffar"></ul>
         <button type="button" class="mer" id="visa-alla" hidden></button>
       </div>
@@ -94,6 +113,14 @@
     <a class="lank" href="sites.html">ChatGPT siter</a>
     <span class="lankskilje" aria-hidden="true">·</span>
     <a class="lank" href="https://levande-litteratur.hlgk.chatgpt.site" rel="noreferrer">Privat sökning</a>
+    <details class="lektion-import">
+      <summary>Lektionskort</summary>
+      <p>Välj din privata lektionsfil. Den laddas inte upp och glöms när du laddar om eller stänger fliken.</p>
+      <label for="lektionskort-fil">Läs in lektionsarkiv (JSON)</label>
+      <input type="file" id="lektionskort-fil" accept="application/json,.json">
+      <button type="button" id="lektionskort-tom">Ta bort inlästa kort</button>
+      <p id="lektionskort-status" role="status"></p>
+    </details>
     <span class="horisontinfo" id="horisont-info"></span>
   </footer>
 
@@ -140,6 +167,7 @@
 
   <main class="full-huvud">
     <section class="full-vy" id="full-listvy" aria-label="Träfflista i fullskärm">
+      <section class="lektionskort" id="lektionskort-full" aria-label="Lektionskort" hidden></section>
       <ul class="traffar" id="full-traffar"></ul>
     </section>
 
@@ -182,6 +210,7 @@
 <div class="brodrost" id="brodrost" role="status" aria-live="polite"></div>
 
 <noscript><p style="padding:2rem">MärkR behöver JavaScript för att söka.</p></noscript>
-<script src="app.js?v=20261125-sokgenvagar"></script>
+<script src="lektionskort.js?v=20261201"></script>
+<script src="app.js?v=20261201-lektionskort"></script>
 </body>
 </html>

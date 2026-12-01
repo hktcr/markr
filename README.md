@@ -320,3 +320,15 @@ En resurs behåller samma post-id. `url` öppnar den avsiktligt valda aktuella v
 Det valfria objektet `versioner` har `aktuell`, `tidigare` (lista), `notering`, `loggUrl` och `kallhistorikUrl`. Varje äldre post har `version`, `datum`, `url`, `reservUrl` och `notering`. I informationspanelen visas **Tidigare versioner / säkerhetskopior**, infällt från början. En ny utgåva kräver bevarad, provad föregående visningsversion och matchande PDF innan huvudpekaren flyttas. Källhistorik märks separat som återställningsunderlag. Ingen historik fabriceras när direkt öppningsbara äldre versioner saknas. Ägarbeslut om gallring gäller fortsatt.
 
 [Forskningsbildens metod](https://github.com/hktcr/gaia-tools/blob/main/forskningsbilder/METOD.md) och [poängkompressionens erfarenhetslogg](https://github.com/hktcr/gaia-tools/blob/main/moten/ai-2026-11-11/presentation/LOGG.md) ger bakgrund.
+
+## Lektionskort
+
+Under **Lektionskort** i sidfoten kan du läsa in din egen privata JSON-fil.
+Sök sedan till exempel på ett datum i formen ÅÅÅÅ-MM-DD, D/M eller D månad
+och vid behov en klassbeteckning. Varje träff är ett utfällbart pass med
+öppna- och kopieralänkar. Vanliga bokmärken påverkas inte.
+Lektionsfiler läggs aldrig i bokmarken.json eller i publiceringsrepot.
+Filen läses enbart i fliken, lagras inte på webbplatsen och glöms vid omladdning.
+Länkar till privata resurser behåller sin ursprungliga åtkomstkontroll.
+
+Filformat: `{"format":"markr-lektionskort-1","kort":[{"datum":"2031-12-01","klass":"BJKA2-29","tid":"12.55","titel":"Exempel","lankar":[{"namn":"Exempellänk","url":"https://example.com/","atkomst":"publik"}]}]}`.

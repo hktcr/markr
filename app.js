@@ -1090,7 +1090,10 @@ function synkaSokfalt(varde) {
 function slutforSoktransaktion(fraga) {
   synkaSokfalt(el.sok.value);
   el.fullOppna.disabled = el.katOppna.disabled = synligaBokmarken().length === 0;
-  if (!fullskarm.oppen) return;
+  if (!fullskarm.oppen) {
+    document.dispatchEvent(new CustomEvent('markr-sok', { detail: el.sok.value }));
+    return;
+  }
 
   fullskarm.snapshot = traffar;
   if (!fullskarm.ankareUrl || !traffar.some(bm => bm.url === fullskarm.ankareUrl)) {
@@ -1098,6 +1101,7 @@ function slutforSoktransaktion(fraga) {
   }
   fullskarm.relationer = beraknaRelationer(fullskarm.snapshot, fullskarm.ankareUrl);
   renderaFullskarm(fraga.ord);
+  document.dispatchEvent(new CustomEvent('markr-sok', { detail: el.sok.value }));
 }
 
 function renderaFullskarm(ord) {
