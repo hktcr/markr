@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-11-30",
+  "uppdaterad": "2026-12-01",
   "taxonomiVersion": 2,
   "omraden": [
     "Skola och undervisning",
@@ -12,6 +12,253 @@
     "Allmän kunskap och referens"
   ],
   "bokmarken": [
+    {
+      "id": 292,
+      "url": "https://hktcr.github.io/gaia-tools/kretsprojektor/",
+      "titel": "Kretsprojektorn · ellära",
+      "beskrivning": "Stort klickbart kopplingsschema för NO, projektor och helskärm. Växla mellan enkel och stor krets, serie, parallell och blandad. Visa ström i A, spänning i V eller lampornas effekt i W var för sig.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Ellära",
+        "Kopplingsschema",
+        "Serie- och parallellkoppling",
+        "Resistans",
+        "Simulering"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 293,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/",
+      "titel": "NP-kort · ellära och magnetism",
+      "beskrivning": "Sökbara frisläppta nationella provuppgifter i fysik åk 9. Filtrera på arbetsområde och öppna uppgiften och den officiella bedömningsanvisningen direkt på rätt PDF-sidor. Elevvy för projektor.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Ellära",
+        "Magnetism",
+        "Induktion",
+        "Nationella prov",
+        "Bedömning"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 294,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt19-a1-3",
+      "titel": "NP fysik VT19 · Idrottshallens lampor",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A1 uppgift 3. Ellära: Parallellkoppling · sluten krets. Cirka 2 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Ellära",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Parallellkoppling",
+        "sluten krets"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 295,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt13-a1-6",
+      "titel": "NP fysik VT13 · Belysning i kaninburen",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A1 uppgift 6. Ellära: Kopplingsschema · spänning · ljusstyrka. Cirka 5 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Ellära",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Kopplingsschema",
+        "spänning",
+        "ljusstyrka"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 296,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt14-a1-3",
+      "titel": "NP fysik VT14 · Kretsen i lådan",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A1 uppgift 3. Ellära: Rita kopplingsschema · brytare. Cirka 10 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Ellära",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Rita kopplingsschema",
+        "brytare"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 297,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt15-a1-2",
+      "titel": "NP fysik VT15 · Välj högtalarkabel",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A1 uppgift 2. Ellära: Resistans · längd · tjocklek. Cirka 3 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Ellära",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Resistans",
+        "längd",
+        "tjocklek"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 298,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt18-a1-2",
+      "titel": "NP fysik VT18 · Varför blir brödrosten varm?",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A1 uppgift 2. Ellära: Resistans · energi · värme. Cirka 4 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Ellära",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Resistans",
+        "energi",
+        "värme"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 299,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt18-a3-16",
+      "titel": "NP fysik VT18 · Undersök en elektromagnet",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A3 uppgift 16. Magnetism: Elektromagnetism · planera undersökning. Cirka 15 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Magnetism",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Elektromagnetism",
+        "planera undersökning"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
+    {
+      "id": 300,
+      "url": "https://hktcr.github.io/gaia-tools/np-ellara/#np-vt13-a1-12",
+      "titel": "NP fysik VT13 · Från magnet och spole till generator",
+      "beskrivning": "Frisläppt nationellt prov i fysik åk 9, A1 uppgift 12. Induktion: Magnetism · generator · energi. Cirka 12 min. NP-kortet länkar till uppgiften och den officiella bedömningsanvisningen hos Umeå universitet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "Induktion",
+        "NO",
+        "Fysik",
+        "Nationella prov",
+        "Bedömning",
+        "Magnetism",
+        "generator",
+        "energi"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-01"
+    },
     {
       "id": 289,
       "url": "https://vinterobservatoriet-lararprov.hlgk.chatgpt.site/?klass=a1",

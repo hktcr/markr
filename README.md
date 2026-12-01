@@ -93,6 +93,10 @@ sökningen, men visas inte som huvudkategorier. För Drive-mappar kan det valfri
 `mappForalderId` peka på en annan Drive-post och därmed beskriva en verifierad
 mapphierarki. Referensen får inte bilda en cykel.
 
+## Frisläppta NP-uppgifter
+
+Sök per arbetsområde (t.ex. NP ellära, NP magnetism eller NP induktion). Registrera ett djuplänkat kort per verifierad uppgift och en gemensam samling. Varje kort ska länka direkt till uppgift och till rätt sida i officiell bedömningsanvisning. Se [NP-rutinen](https://github.com/hktcr/gaia-tools/blob/main/np-ellara/AGENTS.md).
+
 ## Sökningen
 
 Varje sökord måste träffa någonstans, orden kombineras med OCH så att fler

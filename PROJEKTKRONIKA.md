@@ -644,3 +644,7 @@ verifierades efter rättelsen.
 workstream_id: WS-c8d6982e-3021-5dc9-a78c-0c113f338e8a;
 event_id: EVT-markr-veckounderhall-20261130. Evidens: färsk `main`,
 Drive-återläsning och reproducerbar testkörning. Signatur: gAIa.
+
+## 2026-12-01 | Kretsprojektorn och frisläppta NP-kort
+
+Tillagda under Skola och undervisning: [Kretsprojektorn](https://hktcr.github.io/gaia-tools/kretsprojektor/) samt [NP-kort för ellära och magnetism](https://hktcr.github.io/gaia-tools/np-ellara/) med sju sökbara djuplänkar. Två källänkar per kort, direkt till rätt sida i prov och bedömningsanvisning. Tidigare bokmärken bevarades.
