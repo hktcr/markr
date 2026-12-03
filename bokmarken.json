@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-01",
+  "uppdaterad": "2026-12-03",
   "taxonomiVersion": 2,
   "omraden": [
     "Skola och undervisning",
@@ -12,6 +12,34 @@
     "Allmän kunskap och referens"
   ],
   "bokmarken": [
+    {
+      "id": 302,
+      "url": "https://hktcr.github.io/gaia-tools/magnetprojektorn/",
+      "titel": "Magnetprojektorn · järnfilspån och magnetfält",
+      "beskrivning": "Interaktiv demonstration i fysik för projektor och helskärm. Häll ut järnfilspån, flytta och vänd upp till tio stavmagneter och jämför fältet med pilar och kompass.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Magnetism",
+        "Magnetfält",
+        "Järnfilspån",
+        "Kompass",
+        "Simulering",
+        "Interaktiv demonstration"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-03"
+    },
     {
       "id": 301,
       "url": "https://hktcr.github.io/gaia-tools/vattenanalogin/",
