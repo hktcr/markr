@@ -681,3 +681,18 @@ workstream_id: WS-c8d6982e-3021-5dc9-a78c-0c113f338e8a;
 event_id: EVT-markr-veckounderhall-20261207. Evidens: färsk `main`,
 Drive-återläsning, HTTP-kontroll och reproducerbar testkörning. Signatur:
 gAIa.
+
+### Driftavvikelse vid kvittoskrivning
+
+Skrivningen av veckokvittot till Drive-objektet
+`1Q_cClrq7WhvuVPnjzwKyv_zGyQFkC5wq` gjordes inte. Objektet heter fortfarande
+`DAGSNAV_DRIFT.json`, men färsk råhämtning visar 1 281 798 byte Markdown med
+en Dagsnav-krönika som startinnehåll och utan `state.markr`; MIME-typen är
+`text/markdown`, senast ändrad 2026-12-06 20.40.17 UTC. Bekräftad följd är att
+veckans verifierade commit och lyckadtid inte kan sammanfogas med den
+föreskrivna staten utan risk för dataförlust. Bekräftad orsak till
+skrivstoppet är den saknade statstrukturen; orsaken till att objektets innehåll
+och typ har ändrats är okänd. Två läsförsök av revisionslistan gav
+`Mcp error -32603: Internal error`. Nästa steg är att återställa en verifierad
+driftbas via Drive-versionhistoriken eller ange en ny kanonisk statfil och
+sedan återföra detta event-id. Senaste lyckadpunkt flyttades inte.
