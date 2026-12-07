@@ -653,3 +653,31 @@ Tillagda under Skola och undervisning: [Kretsprojektorn](https://hktcr.github.io
 
 - Vattenanalogin har en separat sökpost och en sajtöversiktslänk. Sökord: vattenanalogi, interaktiv demonstration, parallellkoppling, ström, spänning och resistans.
 - Kretsprojektorns registrerade beskrivning anger nu flera kretsstorlekar.
+
+## 2026-12-07 | Veckounderhåll, lektionskort och nya NO-resurser
+
+Sedan föregående veckokvitto har MärkR fått posterna 287–302: utskriftsmallar
+för kalenderinlägg, Skolinspektionens rapport 2026:082, tre lärarkopior av
+Vinterobservatoriet samt Kretsprojektorn, sju djuplänkade NP-kort,
+Vattenanalogin och Magnetprojektorn. De nytillkomna publika adresserna
+öppnades med HTTP 200. Lärarkopiorna behåller sina avgränsade ingångar och
+beskrivs uttryckligen som förhandsvisningar, inte elevkalendrar.
+
+MärkR har också fått lokal sökning efter privata lektionskort via klass och
+datum. Filen läses endast i den aktuella fliken, privata länkar överförs inte
+och felaktiga eller dubbla kort avvisas. Veckounderhållet fann att den
+fristående regressionssviten för detta flöde inte ingick i `npm test`.
+Testkommandot omfattar därför nu både huvudsvitens 483 kontroller och den
+fristående lektionskortssviten.
+
+Registerkontrollen gav 265 unika id:n och URL:er: 252 aktiva och 13
+arkiverade poster, åtta etablerade områden, tolv etablerade typer samt endast
+livscyklerna Aktiv och Arkiverad. Ingen indirekt Drive-yta kallas
+Originalarkiv. FotoR-kedjan 235 → 236 → 234 återlästes skrivskyddat;
+Analysinkorgen var tom och krävde därför ingen spårning av bildid eller
+originalpekare. Samtliga åtta aktiva Drive-mappar kunde listas.
+
+workstream_id: WS-c8d6982e-3021-5dc9-a78c-0c113f338e8a;
+event_id: EVT-markr-veckounderhall-20261207. Evidens: färsk `main`,
+Drive-återläsning, HTTP-kontroll och reproducerbar testkörning. Signatur:
+gAIa.
