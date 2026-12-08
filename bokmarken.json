@@ -8130,6 +8130,44 @@
       "legacyTaggar": [],
       "mappForalderId": null,
       "tillagd": "2026-12-08"
+    },
+    {
+      "id": 304,
+      "url": "https://hktcr.github.io/gaia-tools/the-new-password/sv/",
+      "titel": "Det nya lösenordet · svensk bildberättelse",
+      "beskrivning": "Kort klassrumspresentation om ett lösenordsbyte som spårar ur. Tolv illustrerade bilder med synliga tecken och en avslutning om långa, unika lösenfraser. Formulärets regler är en del av skämtet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Presentation",
+      "kontexter": [],
+      "projekt": [
+        "gAIa",
+        "NO79"
+      ],
+      "amnen": [
+        "Lösenord",
+        "Digital kompetens",
+        "Informationssäkerhet",
+        "Presentationer"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-08",
+      "versioner": {
+        "aktuell": "7",
+        "tidigare": [
+          {
+            "version": "6",
+            "datum": "2026-12-08",
+            "url": "https://hktcr.github.io/gaia-tools/the-new-password/sv/version-6/",
+            "reservUrl": "https://hktcr.github.io/gaia-tools/the-new-password/sv/version-6/Det-nya-losenordet.pdf",
+            "notering": "Föregående svenska utgåva, med 13 bilder."
+          }
+        ],
+        "notering": "Svensk utgåva 7. En regel per steg, stigande frustration och ett separat råd till eleverna."
+      }
     }
   ],
   "senasteGallring": {
