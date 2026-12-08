@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-03",
+  "uppdaterad": "2026-12-08",
   "taxonomiVersion": 2,
   "omraden": [
     "Skola och undervisning",
@@ -8100,6 +8100,36 @@
         "Repetition",
         "Pedagogiska spel"
       ]
+    },
+    {
+      "id": 303,
+      "url": "https://hktcr.github.io/gaia-tools/ai-och-planeten/",
+      "titel": "AI och planeten · illustrerad lektionspresentation",
+      "beskrivning": "Presentation om AI, el, klimat och miljö. Illustrerade elevfrågor, världskarta med valbara lager och en källnära debattrunda. Växla till bild utan fråga och öppna tabeller och källor när de behövs.",
+      "omrade": "Skola och undervisning",
+      "typ": "Presentation",
+      "kontexter": [],
+      "projekt": [
+        "gAIa",
+        "NO79"
+      ],
+      "amnen": [
+        "AI",
+        "Generativ AI",
+        "Energi",
+        "Klimat",
+        "Miljöpåverkan",
+        "Datacenter",
+        "Källkritik",
+        "NO",
+        "Presentationer"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-08"
     }
   ],
   "senasteGallring": {
