@@ -8156,8 +8156,15 @@
       "mappForalderId": null,
       "tillagd": "2026-12-08",
       "versioner": {
-        "aktuell": "7",
+        "aktuell": "8",
         "tidigare": [
+          {
+            "version": "7",
+            "datum": "2026-12-08",
+            "url": "https://hktcr.github.io/gaia-tools/the-new-password/sv/version-7/",
+            "reservUrl": "https://hktcr.github.io/gaia-tools/the-new-password/sv/version-7/Det-nya-losenordet.pdf",
+            "notering": "Svensk utgåva med tolv bilder före omarbetad läsordning och färgstegring."
+          },
           {
             "version": "6",
             "datum": "2026-12-08",
@@ -8166,7 +8173,7 @@
             "notering": "Föregående svenska utgåva, med 13 bilder."
           }
         ],
-        "notering": "Svensk utgåva 7. En regel per steg, stigande frustration och ett separat råd till eleverna."
+        "notering": "Svensk utgåva 8. Läs inmatning, systemets besked och replik i den ordningen. Figuren blir allt rödare, med oförändrad bakgrund."
       }
     }
   ],
