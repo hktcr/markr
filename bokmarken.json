@@ -8179,8 +8179,8 @@
     {
       "id": 305,
       "url": "https://provstudio-no.hlgk.chatgpt.site/signin-with-chatgpt?return_to=%2F%3Fvy%3Dlarare",
-      "titel": "NP tillsammans · Lärarinloggning",
-      "beskrivning": "Logga in med ChatGPT för att skapa klasspass, dela ut koder och följa elevsvaren. Fysik VT 2017, alla 18 uppgifter med original och bedömningsanvisningar.",
+      "titel": "NP tillsammans · Lärarinloggning för äldre webbversion",
+      "beskrivning": "Original och bedömningsanvisningar för alla 18 uppgifter. Denna version använder två koder. Välj Lärarstart för gemensam klasskod.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
@@ -8230,9 +8230,32 @@
     },
     {
       "id": 307,
-      "url": "https://provstudio-no.hlgk.chatgpt.site/?vy=elev",
+      "url": "https://hktcr.github.io/markr/np/",
       "titel": "NP tillsammans · Elevsida",
-      "beskrivning": "Vi utforskar fysikuppgifter från tidigare nationella prov. Här får vi tänka, pröva och lära oss tillsammans. Gå med i lektionen med klasskod och personlig svarskod. Inget konto behövs.",
+      "beskrivning": "Gå med i lektionen med klasskoden på tavlan. Inget konto, namn eller personlig svarskod behövs. Kräver att läraren startat NP-klassrum på samma nät.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Nationella prov"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-15"
+    },
+    {
+      "id": 308,
+      "url": "https://hktcr.github.io/markr/np/?larare",
+      "titel": "NP tillsammans · Lärarstart med en klasskod",
+      "beskrivning": "Öppna Starta.command i NP-klassrum på din Mac. Lärarvyn öppnas automatiskt. Visa tavlan för klassen.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
