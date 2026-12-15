@@ -8199,6 +8199,34 @@
       "legacyTaggar": [],
       "mappForalderId": null,
       "tillagd": "2026-12-15"
+    },
+    {
+      "id": 306,
+      "url": "https://hktcr.github.io/gaia-play/vinterkryss-soderasen/",
+      "titel": "Vinterkrysset · Vinterspår på Söderåsen",
+      "beskrivning": "Vinterkorsord i NO för årskurs 7 och 8 med 65 uppgifter på Söderåsen. Eleverna får ledtrådar i bild och ljud, spelar trädmemory, bygger näringsvävar och löser Snötornet.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Biologi",
+        "Ekologi",
+        "Fysik",
+        "Kemi",
+        "Matematik",
+        "Korsord",
+        "Pedagogiska spel"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-15"
     }
   ],
   "senasteGallring": {
