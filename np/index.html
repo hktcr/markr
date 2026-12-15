@@ -3,7 +3,7 @@
 <main><header><svg width="42" height="42" viewBox="0 0 42 42"><rect width="42" height="42" rx="12" fill="#075953"/><path d="M7 23 Q12 23 15 13 T22 23 T29 23 T36 16" stroke="white" fill="none" stroke-width="2.7"/><circle cx="32" cy="10" r="3" fill="#ffd28c"/></svg>Fysik</header><h1>NP tillsammans</h1>
 <section id="student"><p>Vi utforskar fysikuppgifter från tidigare nationella prov. Här får vi tänka, pröva och lära oss tillsammans.</p>
 <form autocomplete="off"><label for="code">Klasskod</label><input id="code" required maxlength="16" autocapitalize="characters" spellcheck="false" aria-describedby="hint"><small id="hint">Använd koden på tavlan. Du kan hoppa över mellanslagen.</small><button>Gå med i lektionen</button><p id="err" role="alert"></p></form><p class="privacy">Läraren ser svaren, men inte vem som har skrivit vad.</p></section>
-<section hidden id="teacher"><h2>Starta ett klasspass</h2><p>Öppna <b>Starta.command</b> i den uppackade mappen NP-klassrum på lärardatorn. Lärarvyn öppnas automatiskt. Om du redan har startat passet går du tillbaka till den fliken.</p><p>Välj <b>Öppna tavlan</b>. Visa bara tavlan för klassen. Låt eleverna gå till <a href="./">elevsidan</a> och skriva koden med elva tecken.</p><p>Prova från en elevdator först. Passet kräver ett betrott lokalt nätverk där enheterna får kommunicera.</p></section></main>
+<section hidden id="teacher"><a href="https://provstudio-no.hlgk.chatgpt.site/signin-with-chatgpt?return_to=%2F%3Fvy%3Dlarare">Öppna lärarsidan</a></section></main>
 <script>const alphabet='23456789ABCDEFGHJKLMNPQRSTUVWXYZ'
 function digits(n){let s='';for(let i=0;i<5;i++){s=alphabet[n%32]+s;n=Math.floor(n/32)}return s}
 function check(s){let n=0;for(const c of s)n=(n*3+alphabet.indexOf(c))%32;return alphabet[n]}
@@ -21,6 +21,6 @@ function read(raw){
  if(b>272||k<10000000)return
  return 'http://'+(b<256?'10.'+b:b<272?'172.'+(b-240):'192.168')+'.'+((n>>8)&255)+'.'+(n&255)+':8147/#'+k
 }
-if(location.search==='?larare'){document.querySelector('#student').hidden=true;document.querySelector('#teacher').hidden=false}
+if(location.search==='?larare'){document.querySelector('#student').hidden=true;document.querySelector('#teacher').hidden=false;location.replace('https://provstudio-no.hlgk.chatgpt.site/signin-with-chatgpt?return_to=%2F%3Fvy%3Dlarare')}
 document.querySelector('form').onsubmit=e=>{e.preventDefault();let url=read(document.querySelector('input').value);if(url)location.assign(url);else document.querySelector('#err').textContent='Kontrollera de elva tecknen på tavlan och försök igen.'}
 </script></html>
