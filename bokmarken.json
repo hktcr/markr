@@ -8230,9 +8230,9 @@
     },
     {
       "id": 307,
-      "url": "https://hktcr.github.io/markr/np/",
-      "titel": "NP tillsammans · Elevsida för lokal reserv",
-      "beskrivning": "Endast för den separata lokala versionen. Klasskoder från webbsidans lärarinloggning fungerar inte här.",
+      "url": "https://provstudio-no.hlgk.chatgpt.site/?vy=elev",
+      "titel": "NP tillsammans · Elevsida",
+      "beskrivning": "Hör till lärarinloggningen på webben. Den här versionen kräver både klasskod och personlig svarskod. Läraren ser elevnummer.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
@@ -8256,6 +8256,29 @@
       "url": "https://hktcr.github.io/markr/np/?larare",
       "titel": "NP tillsammans · Tidigare startlänk",
       "beskrivning": "Vidarebefordrar till lärarinloggningen på webben.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Nationella prov"
+      ],
+      "period": "HT26",
+      "livscykel": "Arkiverad",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-15"
+    },
+    {
+      "id": 309,
+      "url": "https://hktcr.github.io/markr/np/",
+      "titel": "NP tillsammans · Elevsida för lokal reserv",
+      "beskrivning": "Endast för den separata lokala versionen. Klasskoder från webbsidans lärarinloggning fungerar inte här.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
