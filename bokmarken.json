@@ -8178,9 +8178,9 @@
     },
     {
       "id": 305,
-      "url": "https://provstudio-no.hlgk.chatgpt.site/",
-      "titel": "Provstudion NO · Nationellt prov i fysik VT 2017",
-      "beskrivning": "Privat lärarvy för genomgång av gammalt NP i fysik åk 9. Alla 18 uppgifter i A1, A2, A3 och B med original och bedömningsanvisningar. Digitala elevsvar kräver lokalt klassrumspaket.",
+      "url": "https://provstudio-no.hlgk.chatgpt.site/signin-with-chatgpt?return_to=%2F%3Fvy%3Dlarare",
+      "titel": "NP tillsammans · Lärarinloggning",
+      "beskrivning": "Logga in med ChatGPT för att skapa klasspass, dela ut koder och följa elevsvaren. Fysik VT 2017, alla 18 uppgifter med original och bedömningsanvisningar.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
@@ -8220,6 +8220,29 @@
         "Matematik",
         "Korsord",
         "Pedagogiska spel"
+      ],
+      "period": "HT26",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-15"
+    },
+    {
+      "id": 307,
+      "url": "https://provstudio-no.hlgk.chatgpt.site/?vy=elev",
+      "titel": "NP tillsammans · Elevsida",
+      "beskrivning": "Vi utforskar fysikuppgifter från tidigare nationella prov. Här får vi tänka, pröva och lära oss tillsammans. Gå med i lektionen med klasskod och personlig svarskod. Inget konto behövs.",
+      "omrade": "Skola och undervisning",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "NO79"
+      ],
+      "amnen": [
+        "NO",
+        "Fysik",
+        "Nationella prov"
       ],
       "period": "HT26",
       "livscykel": "Aktiv",
