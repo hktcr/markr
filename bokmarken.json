@@ -8179,8 +8179,8 @@
     {
       "id": 305,
       "url": "https://provstudio-no.hlgk.chatgpt.site/signin-with-chatgpt?return_to=%2F%3Fvy%3Dlarare",
-      "titel": "NP tillsammans · Lärarinloggning för äldre webbversion",
-      "beskrivning": "Original och bedömningsanvisningar för alla 18 uppgifter. Denna version använder två koder. Välj Lärarstart för gemensam klasskod.",
+      "titel": "NP tillsammans · Lärarinloggning",
+      "beskrivning": "Öppna lärarsidan i webbläsaren. Här finns alla 18 uppgifter, original och bedömningsanvisningar. Använd för gemensam genomgång. Webbversionens svarsinsamling kräver fortfarande personliga svarskoder.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
@@ -8231,8 +8231,8 @@
     {
       "id": 307,
       "url": "https://hktcr.github.io/markr/np/",
-      "titel": "NP tillsammans · Elevsida",
-      "beskrivning": "Gå med i lektionen med klasskoden på tavlan. Inget konto, namn eller personlig svarskod behövs. Kräver att läraren startat NP-klassrum på samma nät.",
+      "titel": "NP tillsammans · Elevsida för lokal reserv",
+      "beskrivning": "Endast för den separata lokala versionen. Klasskoder från webbsidans lärarinloggning fungerar inte här.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
@@ -8254,8 +8254,8 @@
     {
       "id": 308,
       "url": "https://hktcr.github.io/markr/np/?larare",
-      "titel": "NP tillsammans · Lärarstart med en klasskod",
-      "beskrivning": "Öppna Starta.command i NP-klassrum på din Mac. Lärarvyn öppnas automatiskt. Visa tavlan för klassen.",
+      "titel": "NP tillsammans · Tidigare startlänk",
+      "beskrivning": "Vidarebefordrar till lärarinloggningen på webben.",
       "omrade": "Skola och undervisning",
       "typ": "Webbapp",
       "kontexter": [],
@@ -8268,7 +8268,7 @@
         "Nationella prov"
       ],
       "period": "HT26",
-      "livscykel": "Aktiv",
+      "livscykel": "Arkiverad",
       "favorit": false,
       "legacyTaggar": [],
       "mappForalderId": null,
