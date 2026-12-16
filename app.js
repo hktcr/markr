@@ -749,6 +749,37 @@ function ritaTomt() {
   return li;
 }
 
+function byggKopieraknapp(bm) {
+  const knapp = document.createElement('button');
+  knapp.type = 'button';
+  knapp.className = 'traff-kopiera';
+  knapp.title = 'Kopiera länk';
+  knapp.setAttribute('aria-label', 'Kopiera länk till ' + bm.visningstitel);
+  const ikon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  ikon.setAttribute('viewBox', '0 0 24 24');
+  ikon.setAttribute('aria-hidden', 'true');
+  const linje = document.createElementNS(ikon.namespaceURI, 'path');
+  const kedja = 'M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.72 M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.72';
+  linje.setAttribute('d', kedja);
+  ikon.append(linje);
+  knapp.append(ikon);
+  let timer;
+  knapp.addEventListener('click', async () => {
+    clearTimeout(timer);
+    linje.setAttribute('d', kedja);
+    try {
+      await navigator.clipboard.writeText(bm.url);
+    } catch {
+      window.prompt('Kopiera länken manuellt', bm.url);
+      return;
+    }
+    linje.setAttribute('d', 'M4 12l5 5L20 6');
+    brodrost('Länken kopierad');
+    timer = setTimeout(() => linje.setAttribute('d', kedja), 1600);
+  });
+  return knapp;
+}
+
 function fyllLista(behallare, lista, ord, indexStart) {
   behallare.textContent = '';
   const frag = document.createDocumentFragment();
@@ -801,7 +832,7 @@ function fyllLista(behallare, lista, ord, indexStart) {
     if (markor) {
       huvud.append(markor);
     }
-    huvud.append(a, expandera);
+    huvud.append(a, byggKopieraknapp(bm), expandera);
     li.append(huvud, detalj);
     frag.append(li);
   });

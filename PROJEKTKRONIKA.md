@@ -696,3 +696,7 @@ och typ har ändrats är okänd. Två läsförsök av revisionslistan gav
 `Mcp error -32603: Internal error`. Nästa steg är att återställa en verifierad
 driftbas via Drive-versionhistoriken eller ange en ny kanonisk statfil och
 sedan återföra detta event-id. Senaste lyckadpunkt flyttades inte.
+
+
+## 2026-12-16 Kopiera länk från sökträff
+MARKR-SOK-001 / EVT-20261216-MARKR-KOPIERA. Kedjeikonen i vanlig lista och helskärmslista kopierar hela bokmärkesadressen. Bock vid framgång, manuell kopiering vid nekad åtkomst. Lokalt DOM-test med simulerat urklipp och äldre testdata kontrollerade två träffar per vy, bibehållen sökning, detaljknapp och reservväg. [Huvudkrönika](https://drive.google.com/open?id=1c5gcTDT82TCl3pneLupbvMvQ9ZfD1wRW).

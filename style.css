@@ -766,7 +766,7 @@ body {
 .traffhuvud {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: stretch;
 }
 
@@ -779,6 +779,7 @@ body {
   transition: background 0.12s ease;
 }
 
+.traff-kopiera,
 .traff-expandera {
   align-self: center;
   display: grid;
@@ -794,6 +795,18 @@ body {
   cursor: pointer;
 }
 
+.traff-kopiera { margin: 0; }
+.traff-kopiera svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.traff-kopiera:hover,
+.traff-kopiera:focus-visible { background: var(--sot-2); color: var(--massing-lj); }
 .traff-expandera:hover,
 .traff-expandera:focus-visible { color: var(--massing-lj); }
 
