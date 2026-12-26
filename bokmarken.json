@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-15",
+  "uppdaterad": "2026-12-26",
   "taxonomiVersion": 2,
   "omraden": [
     "Skola och undervisning",
@@ -8296,6 +8296,33 @@
       "legacyTaggar": [],
       "mappForalderId": null,
       "tillagd": "2026-12-15"
+    },
+    {
+      "id": 310,
+      "url": "https://scorch-retro.hlgk.chatgpt.site",
+      "titel": "Scorch – Solnedgångsduellen",
+      "beskrivning": "Retroinspirerat turordningsspel för mobilen och datorn. Spela lokalt eller bjud in andra med en rumskod, välj spelare och utrustning och utmana familj och vänner.",
+      "omrade": "Egna system och projekt",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "gAIa",
+        "Scorch"
+      ],
+      "amnen": [
+        "Spel",
+        "Retrospel",
+        "Scorched Earth",
+        "DOS",
+        "Flerspelarspel",
+        "Familjespel"
+      ],
+      "period": "",
+      "livscykel": "Aktiv",
+      "favorit": false,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2026-12-26"
     }
   ],
   "senasteGallring": {
