@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-26",
+  "uppdaterad": "2027-01-01",
   "taxonomiVersion": 2,
   "omraden": [
     "Skola och undervisning",
@@ -12,6 +12,29 @@
     "Allmän kunskap och referens"
   ],
   "bokmarken": [
+    {
+      "id": 311,
+      "url": "https://mellan-as-och-a-faltkarta.hlgk.chatgpt.site",
+      "titel": "Mellan ås och å – privat fältbok",
+      "beskrivning": "Privat fältbok med GPS, fältdagar, sparade platser och export. Observationer sparas lokalt; ägarkontot krävs för åtkomst. Ingen automatisk rapportering.",
+      "omrade": "Natur och fältarbete",
+      "typ": "Webbapp",
+      "kontexter": [],
+      "projekt": [
+        "Mellan ås och å"
+      ],
+      "amnen": [
+        "Fåglar",
+        "Fältarbete",
+        "GPS"
+      ],
+      "period": "2027",
+      "livscykel": "Aktiv",
+      "favorit": true,
+      "legacyTaggar": [],
+      "mappForalderId": null,
+      "tillagd": "2027-01-01"
+    },
     {
       "id": 302,
       "url": "https://hktcr.github.io/gaia-tools/magnetprojektorn/",
